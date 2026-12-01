@@ -3,13 +3,28 @@
 **Regia per spettacoli teatrali su macOS e Windows.** Gestisce cue, audio, video, immagini, testi e luci DMX da un'unica interfaccia. Importa i progetti QLab 5.
 
 <!-- CHANGELOG_START -->
-## Cosa c'è di nuovo in v0.4.5
+## Cosa c'è di nuovo in v0.4.6
 
-VDV_LIGHT PRO — novità della versione 0.4.5
+VDV_LIGHT PRO — novità della versione 0.4.6
 Autore: Matteo Tibiletti
 
-Pagina download — versione 0.4.5
-Questa versione porta il COPIONE accanto ai cue: importi il testo dello spettacolo, lo segui durante lo show e colleghi i cue alle battute. Qui trovi anche le novità delle versioni 0.4.3.1, 0.4.3 e 0.4.2. Gli show e le impostazioni delle versioni 0.4.x si aprono senza problemi.
+Pagina download — versione 0.4.6
+Questa versione porta i file dei cue sotto mano: «Modifica originale» apre il file nel programma di modifica che scegli e il cue si aggiorna da solo quando salvi; «Rileva nel Finder» mostra il file; Ctrl+C / Ctrl+V copiano e incollano i cue; Ctrl+W chiude il progetto chiedendo conferma. Qui trovi anche le novità delle versioni 0.4.5, 0.4.3.1, 0.4.3 e 0.4.2. Gli show e le impostazioni delle versioni 0.4.x si aprono senza problemi.
+
+Novità della 0.4.6
+
+Copia e incolla dei cue
+- Ctrl+C e Ctrl+V (anche Cmd+C e Cmd+V sul Mac) copiano uno o più cue e li incollano subito dopo l'ultimo cue selezionato (dopo i suoi cue, se è una sequenza). Il tasto destro ha «Copia» e «Incolla dopo l'ultimo selezionato» (grigia finché non copi qualcosa).
+
+Il file del cue (tasto destro su un cue che non sia luci)
+- «Rileva nel Finder» (Cmd+Maiusc+R): apre il Finder sul file del cue, o su tutti i file dei cue selezionati. Per una dissolvenza mostra il file del cue a cui punta.
+- «Modifica originale» (Cmd+Maiusc+E): apre il file nel programma di modifica. Accanto alla voce si apre l'elenco dei programmi: l'editor preferito per quel tipo di file (audio, video, immagini), gli altri editor installati (Audition, Audacity, Premiere, DaVinci Resolve, Photoshop, GIMP…, mai i semplici lettori come QuickTime o Anteprima), gli ultimi scelti, «Scegli altra applicazione…» e l'elenco di tutti i programmi con ricerca. L'elenco resta aperto finché il mouse è sul menu o sull'elenco.
+- Il programma scelto diventa l'editor preferito di quel tipo di file e si ricorda anche dopo il riavvio (si cambia anche in Impostazioni). Se non è più installato lo dice, senza errori.
+- Quando salvi il file nel programma di modifica, il cue si aggiorna da solo (nuova durata, immagini e colonna sonora riletti). Il file è quello originale, non una copia; la riproduzione non si tocca.
+- Nei dettagli del cue ci sono anche «✏ Modifica originale» e «🔍» accanto al nome del file.
+
+Chiudere il progetto
+- Ctrl+W (Cmd+W) chiude la finestra in primo piano; senza altre finestre aperte chiude il progetto. Ctrl+Maiusc+W lo chiude sempre. Chiede sempre conferma e, se ci sono modifiche, se salvarle; poi torna alla schermata di apertura.
 
 Novità della 0.4.5
 
@@ -80,13 +95,13 @@ Iscriviti per ricevere un messaggio quando viene pubblicata una nuova versione, 
 ## Scarica l'ultima versione
 
 <!-- APP_VERSION_BLOCK_START -->
-**Versione disponibile: v0.4.5** — il numero è riportato anche sui pulsanti. I pulsanti scaricano l'ultima build completata per ciascun sistema operativo.
+**Versione disponibile: v0.4.6** — il numero è riportato anche sui pulsanti. I pulsanti scaricano l'ultima build completata per ciascun sistema operativo.
 
-[![Windows 64 bit — scarica v0.4.5](https://img.shields.io/badge/Windows%2064%20bit-Scarica%20v0.4.5-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.5/VDV_LIGHT.PRO.-.Windows.zip) [![Download Windows](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.5/VDV_LIGHT.PRO.-.Windows.zip?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.5)
+[![Windows 64 bit — scarica v0.4.6](https://img.shields.io/badge/Windows%2064%20bit-Scarica%20v0.4.6-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.6/VDV_LIGHT.PRO.-.Windows.zip) [![Download Windows](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.6/VDV_LIGHT.PRO.-.Windows.zip?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.6)
 
-[![macOS Apple Silicon — M1, M2, M3, M4 — v0.4.5](https://img.shields.io/badge/macOS-M1%20%2F%20M2%20%2F%20M3%20%2F%20M4%20v0.4.5-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.5/VDV_LIGHT.PRO-arm64.dmg) [![Download macOS Apple Silicon](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.5/VDV_LIGHT.PRO-arm64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.5)
+[![macOS Apple Silicon — M1, M2, M3, M4 — v0.4.6](https://img.shields.io/badge/macOS-M1%20%2F%20M2%20%2F%20M3%20%2F%20M4%20v0.4.6-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.6/VDV_LIGHT.PRO-arm64.dmg) [![Download macOS Apple Silicon](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.6/VDV_LIGHT.PRO-arm64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.6)
 
-[![macOS Intel — v0.4.5](https://img.shields.io/badge/macOS-Intel%20v0.4.5-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.5/VDV_LIGHT.PRO-x86_64.dmg) [![Download macOS Intel](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.5/VDV_LIGHT.PRO-x86_64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.5)
+[![macOS Intel — v0.4.6](https://img.shields.io/badge/macOS-Intel%20v0.4.6-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.6/VDV_LIGHT.PRO-x86_64.dmg) [![Download macOS Intel](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.6/VDV_LIGHT.PRO-x86_64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.6)
 <!-- APP_VERSION_BLOCK_END -->
 
 [Altri download e versioni precedenti](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases)
