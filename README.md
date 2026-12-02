@@ -3,13 +3,21 @@
 **Regia per spettacoli teatrali su macOS e Windows.** Gestisce cue, audio, video, immagini, testi e luci DMX da un'unica interfaccia. Importa i progetti QLab 5.
 
 <!-- CHANGELOG_START -->
-## Cosa c'è di nuovo in v0.4.6
+## Cosa c'è di nuovo in v0.4.7
 
-VDV_LIGHT PRO — novità della versione 0.4.6
+VDV_LIGHT PRO — novità della versione 0.4.7
 Autore: Matteo Tibiletti
 
-Pagina download — versione 0.4.6
-Questa versione porta i file dei cue sotto mano: «Modifica originale» apre il file nel programma di modifica che scegli e il cue si aggiorna da solo quando salvi; «Rileva nel Finder» mostra il file; Ctrl+C / Ctrl+V copiano e incollano i cue; Ctrl+W chiude il progetto chiedendo conferma. Qui trovi anche le novità delle versioni 0.4.5, 0.4.3.1, 0.4.3 e 0.4.2. Gli show e le impostazioni delle versioni 0.4.x si aprono senza problemi.
+Pagina download — versione 0.4.7
+Questa versione porta PARTY TIME: tutti i fari del patch vanno da soli in stile discoteca, anche a tempo di musica. Qui trovi anche le novità delle versioni precedenti (0.4.6, 0.4.5, 0.4.3.1, 0.4.3 e 0.4.2). Gli show e le impostazioni delle versioni 0.4.x si aprono senza problemi.
+
+Novità della 0.4.7
+
+Party time (pulsante «🎉 Party time» in alto, o menu Luci)
+- I fari del patch, quelli del dashboard, vanno da soli: colori che si alternano (palette Neon, Arcobaleno, Colori VDV, Caldi, Freddi), teste mobili che si muovono a caso, intensità che pulsano a tempo, gobo a caso e, a richiesta, strobo (spento di base, con avviso). Non serve nessuno in consolle.
+- Tempo: «Automatico» (cursore da 60 a 200 battiti al minuto, oppure TAP) o «A tempo di musica»: il programma ascolta il microfono o l'ingresso audio del Mac e segue la cassa. Si vede il livello, una luce che lampeggia a ogni battito e il tempo riconosciuto.
+- Microfono: il pulsante «Consenti e prova il microfono» fa comparire la richiesta del Mac e mostra il livello; se il programma non è nell'elenco Privacy e sicurezza › Microfono c'è «Ripristina la richiesta» (poi bisogna chiudere e riaprire il programma, come dice il messaggio che compare, con un pulsante per chiuderlo), e un altro pulsante apre direttamente quella pagina delle impostazioni.
+- Si scelgono i fari coinvolti e la luminosità massima. Esc ferma tutto e i fari tornano a riposo. Gli schemi cambiano a caso senza ripetersi subito.
 
 Novità della 0.4.6
 
@@ -95,13 +103,13 @@ Iscriviti per ricevere un messaggio quando viene pubblicata una nuova versione, 
 ## Scarica l'ultima versione
 
 <!-- APP_VERSION_BLOCK_START -->
-**Versione disponibile: v0.4.6** — il numero è riportato anche sui pulsanti. I pulsanti scaricano l'ultima build completata per ciascun sistema operativo.
+**Versione disponibile: v0.4.7** — il numero è riportato anche sui pulsanti. I pulsanti scaricano l'ultima build completata per ciascun sistema operativo.
 
-[![Windows 64 bit — scarica v0.4.6](https://img.shields.io/badge/Windows%2064%20bit-Scarica%20v0.4.6-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.6/VDV_LIGHT.PRO.-.Windows.zip) [![Download Windows](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.6/VDV_LIGHT.PRO.-.Windows.zip?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.6)
+[![Windows 64 bit — scarica v0.4.7](https://img.shields.io/badge/Windows%2064%20bit-Scarica%20v0.4.7-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.7/VDV_LIGHT.PRO.-.Windows.zip) [![Download Windows](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.7/VDV_LIGHT.PRO.-.Windows.zip?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.7)
 
-[![macOS Apple Silicon — M1, M2, M3, M4 — v0.4.6](https://img.shields.io/badge/macOS-M1%20%2F%20M2%20%2F%20M3%20%2F%20M4%20v0.4.6-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.6/VDV_LIGHT.PRO-arm64.dmg) [![Download macOS Apple Silicon](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.6/VDV_LIGHT.PRO-arm64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.6)
+[![macOS Apple Silicon — M1, M2, M3, M4 — v0.4.7](https://img.shields.io/badge/macOS-M1%20%2F%20M2%20%2F%20M3%20%2F%20M4%20v0.4.7-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.7/VDV_LIGHT.PRO-arm64.dmg) [![Download macOS Apple Silicon](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.7/VDV_LIGHT.PRO-arm64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.7)
 
-[![macOS Intel — v0.4.6](https://img.shields.io/badge/macOS-Intel%20v0.4.6-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.6/VDV_LIGHT.PRO-x86_64.dmg) [![Download macOS Intel](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.6/VDV_LIGHT.PRO-x86_64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.6)
+[![macOS Intel — v0.4.7](https://img.shields.io/badge/macOS-Intel%20v0.4.7-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/download/v0.4.7/VDV_LIGHT.PRO-x86_64.dmg) [![Download macOS Intel](https://img.shields.io/github/downloads/teotibi/VDV-LIGHT-PRO-Downloads/v0.4.7/VDV_LIGHT.PRO-x86_64.dmg?label=download&style=flat-square)](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases/tag/v0.4.7)
 <!-- APP_VERSION_BLOCK_END -->
 
 [Altri download e versioni precedenti](https://github.com/teotibi/VDV-LIGHT-PRO-Downloads/releases)
